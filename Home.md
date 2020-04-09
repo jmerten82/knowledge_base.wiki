@@ -22,7 +22,9 @@ Some description
 ### General
 * [Hinton et al. (2006): A fast learning algorithm for deep belief net](https://www.cs.toronto.edu/~hinton/absps/fastnc.pdf)
 ### CV
+* [Krizhevsky et al. (2012): “Imagenet classification with deep convolutional neural networks.”](http://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networ)
 ### NLP
+* [Vaswani et al. (2017): Attention is all you need](http://papers.nips.cc/paper/7181-attention-is-all-you-need)
 ### GAN
 
 ## Articles 
