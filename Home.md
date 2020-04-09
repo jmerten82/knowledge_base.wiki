@@ -4,6 +4,7 @@ Some description
 ## Data structures and basic operations
 * [Pandas](https://github.com/pandas-dev/pandas)
 * [Spark](https://github.com/apache/spark)
+* [Dask](https://github.com/dask/dask)
 ## Machine -and Deep Learning
 * [PyTorch](https://github.com/pytorch/pytorch)
 * [Tensorflow](https://github.com/tensorflow/tensorflow)
