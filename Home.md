@@ -10,10 +10,22 @@ Some description
 * [Tensorflow](https://github.com/tensorflow/tensorflow)
 ## Spatial
 ## Linear Algebra
+* [cuBLAS](https://developer.nvidia.com/cublas)
+* [MAGMA](http://icl.cs.utk.edu/magma/)
+* [Eigen](https://gitlab.com/libeigen/eigen)
 ## Optimisation
 * [Microsoft DeepSpeed](https://github.com/microsoft/DeepSpeed)
 * [Optimization with PuLP](https://github.com/coin-or/pulp)
-## Papers and articles
+
+# References
+## Papers
+### General
+* [Hinton et al. (2006): A fast learning algorithm for deep belief net](https://www.cs.toronto.edu/~hinton/absps/fastnc.pdf)
+### CV
+### NLP
+### GAN
+
+## Articles 
 In the order that I saw them
 1. [Microsoft Open Sources ZeRO and DeepSpeed: The Technologies Behind the Biggest Language Model in History](https://towardsdatascience.com/microsoft-open-sources-zero-and-deepspeed-the-technologies-behind-the-biggest-language-model-in-5fc70e331b2d)
 
