@@ -21,8 +21,13 @@ Some description
 ## Papers
 ### General
 * [Hinton et al. (2006): A fast learning algorithm for deep belief net](https://www.cs.toronto.edu/~hinton/absps/fastnc.pdf)
+* [Nakkiran et al. (2019): Deep Double Descent: Where Bigger Models and More Data Hurt](https://arxiv.org/abs/1912.02292)
 ### CV
 * [Krizhevsky et al. (2012): “Imagenet classification with deep convolutional neural networks.”](http://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networ)
+* [He et al.(2019): Bag of Tricks for Image Classification (2019)](https://arxiv.org/abs/1812.01187)
+* [Isola et al. (2017): Image-to-image translation with conditional adversarial networks](https://phillipi.github.io/pix2pix/)
+* [Zhu et al. (2017): Unpaired image-to-image translation using cycle-consistent adversarial networks](http://openaccess.thecvf.com/content_iccv_2017/html/Zhu_Unpaired_Image-To-Image_Translation_ICCV_2017_paper.html)
+
 ### NLP
 * [Vaswani et al. (2017): Attention is all you need](http://papers.nips.cc/paper/7181-attention-is-all-you-need)
 ### GAN
