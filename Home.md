@@ -6,9 +6,13 @@ Some description
 * [Spark](https://github.com/apache/spark)
 * [Dask](https://github.com/dask/dask)
 ## Machine -and Deep Learning
+* [scikit-learn](https://github.com/scikit-learn/scikit-learn)
 * [PyTorch](https://github.com/pytorch/pytorch)
 * [Tensorflow](https://github.com/tensorflow/tensorflow)
+* [SHAP](https://github.com/slundberg/shap)
+* [MLflow](https://github.com/mlflow/mlflow)
 ## Spatial
+* [The Computational Geometry Algorithms Library (CGAL)](https://www.cgal.org/)
 ## Linear Algebra
 * [cuBLAS](https://developer.nvidia.com/cublas)
 * [MAGMA](http://icl.cs.utk.edu/magma/)
