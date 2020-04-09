@@ -1,12 +1,15 @@
 
-## Code and libraries
+# Code and libraries
 Some description
-### Machine -and Deep Learning
-### Spatial
-### Linear Algebra
+## Machine -and Deep Learning
+## Spatial
+## Linear Algebra
+## Papers and articles
 
-## Algorithms
+# Algorithms
+## Differential equations
+## Optimisation
 
-## Hardware
+# Hardware
 
-## Mathematics
+# Mathematics
