@@ -20,6 +20,8 @@ Some description
 ## Optimisation
 * [Microsoft DeepSpeed](https://github.com/microsoft/DeepSpeed)
 * [Optimization with PuLP](https://github.com/coin-or/pulp)
+## Various
+* [Daniel Schneider's github](https://github.com/danielsc)
 
 # References
 ## Papers
@@ -41,8 +43,10 @@ Some description
 * [Lundberg et al.(2017): A Unified Approach to Interpreting Model Predictions](https://arxiv.org/abs/1905.13360)
 
 ## Articles 
-In the order that I saw them
+In the reverse order that I saw them
 1. [Microsoft Open Sources ZeRO and DeepSpeed: The Technologies Behind the Biggest Language Model in History](https://towardsdatascience.com/microsoft-open-sources-zero-and-deepspeed-the-technologies-behind-the-biggest-language-model-in-5fc70e331b2d)
+2. [Microsoft Introduces Project Petridish to Find the Best Neural Network for your Problem](https://towardsdatascience.com/microsoft-introduces-project-petridish-to-find-the-best-neural-network-for-your-problem-f3022bee5fce)
+3. [AI Papers to Read in 2020](https://towardsdatascience.com/ai-papers-to-read-in-2020-ac0e4e91d915)
 
 # Algorithms
 ## Differential equations
