@@ -29,6 +29,8 @@ Some description
 * [Hinton et al. (2006): A fast learning algorithm for deep belief net](https://www.cs.toronto.edu/~hinton/absps/fastnc.pdf)
 * [Nakkiran et al. (2019): Deep Double Descent: Where Bigger Models and More Data Hurt](https://arxiv.org/abs/1912.02292)
 * [Hu et al. (2019): Efficient Forward Architecture Search](https://arxiv.org/abs/1905.13360)
+* [Ioffe et al. (2015): Batch Normalization: Accelerating Deep Network Training by Reducing
+Internal Covariate Shift](http://proceedings.mlr.press/v37/ioffe15.pdf)
 ### CV
 * [Krizhevsky et al. (2012): “Imagenet classification with deep convolutional neural networks.”](http://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networ)
 * [He et al.(2019): Bag of Tricks for Image Classification (2019)](https://arxiv.org/abs/1812.01187)
