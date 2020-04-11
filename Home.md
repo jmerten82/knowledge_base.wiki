@@ -34,6 +34,7 @@ Some description
 * [He et al.(2019): Bag of Tricks for Image Classification (2019)](https://arxiv.org/abs/1812.01187)
 * [Isola et al. (2017): Image-to-image translation with conditional adversarial networks](https://phillipi.github.io/pix2pix/)
 * [Zhu et al. (2017): Unpaired image-to-image translation using cycle-consistent adversarial networks](http://openaccess.thecvf.com/content_iccv_2017/html/Zhu_Unpaired_Image-To-Image_Translation_ICCV_2017_paper.html)
+* [Szegedy et al. (2015): Rethinking the Inception Architecture for Computer Vision](https://arxiv.org/abs/1512.00567)
 
 ### NLP
 * [Vaswani et al. (2017): Attention is all you need](http://papers.nips.cc/paper/7181-attention-is-all-you-need)
