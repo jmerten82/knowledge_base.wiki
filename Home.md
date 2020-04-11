@@ -44,9 +44,10 @@ Some description
 
 ## Articles 
 In the reverse order that I saw them
-1. [Microsoft Open Sources ZeRO and DeepSpeed: The Technologies Behind the Biggest Language Model in History](https://towardsdatascience.com/microsoft-open-sources-zero-and-deepspeed-the-technologies-behind-the-biggest-language-model-in-5fc70e331b2d)
-2. [Microsoft Introduces Project Petridish to Find the Best Neural Network for your Problem](https://towardsdatascience.com/microsoft-introduces-project-petridish-to-find-the-best-neural-network-for-your-problem-f3022bee5fce)
-3. [AI Papers to Read in 2020](https://towardsdatascience.com/ai-papers-to-read-in-2020-ac0e4e91d915)
+* [Reasons to Choose PyTorch for Deep Learning](https://towardsdatascience.com/reasons-to-choose-pytorch-for-deep-learning-c087e031eaca)
+* [Microsoft Open Sources ZeRO and DeepSpeed: The Technologies Behind the Biggest Language Model in History](https://towardsdatascience.com/microsoft-open-sources-zero-and-deepspeed-the-technologies-behind-the-biggest-language-model-in-5fc70e331b2d)
+* [Microsoft Introduces Project Petridish to Find the Best Neural Network for your Problem](https://towardsdatascience.com/microsoft-introduces-project-petridish-to-find-the-best-neural-network-for-your-problem-f3022bee5fce)
+* [AI Papers to Read in 2020](https://towardsdatascience.com/ai-papers-to-read-in-2020-ac0e4e91d915)
 
 # Algorithms
 ## Differential equations
