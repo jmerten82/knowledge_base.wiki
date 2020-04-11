@@ -35,6 +35,7 @@ Some description
 * [Isola et al. (2017): Image-to-image translation with conditional adversarial networks](https://phillipi.github.io/pix2pix/)
 * [Zhu et al. (2017): Unpaired image-to-image translation using cycle-consistent adversarial networks](http://openaccess.thecvf.com/content_iccv_2017/html/Zhu_Unpaired_Image-To-Image_Translation_ICCV_2017_paper.html)
 * [Szegedy et al. (2015): Rethinking the Inception Architecture for Computer Vision](https://arxiv.org/abs/1512.00567)
+* [Karpathy et al. (2014): Large-scale Video Classification with Convolutional Neural Networks](https://www.cv-foundation.org/openaccess/content_cvpr_2014/papers/Karpathy_Large-scale_Video_Classification_2014_CVPR_paper.pdf) 
 
 ### NLP
 * [Vaswani et al. (2017): Attention is all you need](http://papers.nips.cc/paper/7181-attention-is-all-you-need)
