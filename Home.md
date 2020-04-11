@@ -51,6 +51,7 @@ Internal Covariate Shift](http://proceedings.mlr.press/v37/ioffe15.pdf)
 
 ## Articles 
 In the reverse order that I saw them
+* [Multivariate Time Series Forecasting with LSTMs in Keras](https://machinelearningmastery.com/multivariate-time-series-forecasting-lstms-keras/)
 * [Capsule Neural Networks — The future for autonomous vehicles](https://towardsdatascience.com/capsule-neural-networks-the-future-for-autonomous-vehicles-f97bc3f7918)
 * [Reasons to Choose PyTorch for Deep Learning](https://towardsdatascience.com/reasons-to-choose-pytorch-for-deep-learning-c087e031eaca)
 * [Microsoft Open Sources ZeRO and DeepSpeed: The Technologies Behind the Biggest Language Model in History](https://towardsdatascience.com/microsoft-open-sources-zero-and-deepspeed-the-technologies-behind-the-biggest-language-model-in-5fc70e331b2d)
