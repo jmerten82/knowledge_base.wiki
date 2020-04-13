@@ -66,3 +66,6 @@ In the reverse order that I saw them
 # Hardware
 
 # Mathematics
+##Mathematical Physics
+* [He (2017): Deep-Learning the Landscape
+](https://arxiv.org/abs/1706.02714)
