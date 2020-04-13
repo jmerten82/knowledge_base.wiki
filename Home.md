@@ -59,6 +59,9 @@ In the reverse order that I saw them
 * [Microsoft Introduces Project Petridish to Find the Best Neural Network for your Problem](https://towardsdatascience.com/microsoft-introduces-project-petridish-to-find-the-best-neural-network-for-your-problem-f3022bee5fce)
 * [AI Papers to Read in 2020](https://towardsdatascience.com/ai-papers-to-read-in-2020-ac0e4e91d915)
 
+## Tutorials
+* [A Beginner-Friendly Guide to PyTorch and How it Works from Scratch](https://medium.com/analytics-vidhya/a-beginner-friendly-guide-to-pytorch-and-how-it-works-from-scratch-25c7c2dceb30)
+
 # Algorithms
 ## Differential equations
 ## Optimisation
@@ -66,6 +69,6 @@ In the reverse order that I saw them
 # Hardware
 
 # Mathematics
-##Mathematical Physics
+## Mathematical Physics
 * [He (2017): Deep-Learning the Landscape
 ](https://arxiv.org/abs/1706.02714)
