@@ -33,6 +33,8 @@ Some description
 Internal Covariate Shift](http://proceedings.mlr.press/v37/ioffe15.pdf)
 * [Srivastava et al. (2014): Dropout: A Simple Way to Prevent Neural Networks from Overfitting](http://jmlr.org/papers/v15/srivastava14a.html)
 * [Sabour et al. (2017): Dynamic Routing Between Capsules](https://arxiv.org/abs/1710.09829)
+* [Miyato et al. (2018): Spectral Normalization for Generative Adversarial Networks](https://arxiv.org/abs/1802.05957)
+* [Chollet (2019): On the Measure of Intelligence](https://arxiv.org/abs/1911.01547)
 ### CV
 * [Krizhevsky et al. (2012): “Imagenet classification with deep convolutional neural networks.”](http://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networ)
 * [He et al.(2019): Bag of Tricks for Image Classification (2019)](https://arxiv.org/abs/1812.01187)
