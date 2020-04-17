@@ -49,7 +49,7 @@ Internal Covariate Shift](http://proceedings.mlr.press/v37/ioffe15.pdf)
 ### GAN
 
 ### XAI
-* [Lundberg et al.(2017): A Unified Approach to Interpreting Model Predictions](https://arxiv.org/abs/1905.13360)
+* [Lundberg et al.(2017): A Unified Approach to Interpreting Model Predictions](https://arxiv.org/abs/1705.07874)
 
 ## Articles 
 In the reverse order that I saw them
