@@ -65,6 +65,8 @@ In the reverse order that I saw them
 ## Tutorials
 * [A Beginner-Friendly Guide to PyTorch and How it Works from Scratch](https://medium.com/analytics-vidhya/a-beginner-friendly-guide-to-pytorch-and-how-it-works-from-scratch-25c7c2dceb30)
 * [PyTorch Basics: Tensors and Gradients](https://medium.com/swlh/pytorch-basics-tensors-and-gradients-eb2f6e8a6eee)
+* [The Jupyter Notebook
+](https://jupyter-notebook.readthedocs.io/en/stable/index.html)
 
 # Algorithms
 ## Differential equations
