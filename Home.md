@@ -43,7 +43,8 @@ Internal Covariate Shift](http://proceedings.mlr.press/v37/ioffe15.pdf)
 * [Szegedy et al. (2015): Rethinking the Inception Architecture for Computer Vision](https://arxiv.org/abs/1512.00567)
 * [Karpathy et al. (2014): Large-scale Video Classification with Convolutional Neural Networks](https://www.cv-foundation.org/openaccess/content_cvpr_2014/papers/Karpathy_Large-scale_Video_Classification_2014_CVPR_paper.pdf)
 * [Lowe (2004): Distinctive Image Features from Scale-Invariant Keypoints](https://link.springer.com/article/10.1023/B:VISI.0000029664.99615.94?LI=true)
-* [Kingma and Ba (2014): Adam: A Method for Stochastic Optimization](https://arxiv.org/abs/1412.6980)  
+* [Kingma and Ba (2014): Adam: A Method for Stochastic Optimization](https://arxiv.org/abs/1412.6980)
+* [Liu et al. (2019): On the Variance of the Adaptive Learning Rate and Beyond](https://arxiv.org/abs/1908.03265v1)
 
 ### NLP
 * [Vaswani et al. (2017): Attention is all you need](http://papers.nips.cc/paper/7181-attention-is-all-you-need)
