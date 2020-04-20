@@ -62,6 +62,10 @@ In the reverse order that I saw them
 * [Microsoft Introduces Project Petridish to Find the Best Neural Network for your Problem](https://towardsdatascience.com/microsoft-introduces-project-petridish-to-find-the-best-neural-network-for-your-problem-f3022bee5fce)
 * [AI Papers to Read in 2020](https://towardsdatascience.com/ai-papers-to-read-in-2020-ac0e4e91d915)
 
+## Blogs
+* [Google AI](https://ai.googleblog.com/)
+* [Medium](https://www.medium.com)
+
 ## Tutorials
 * [A Beginner-Friendly Guide to PyTorch and How it Works from Scratch](https://medium.com/analytics-vidhya/a-beginner-friendly-guide-to-pytorch-and-how-it-works-from-scratch-25c7c2dceb30)
 * [PyTorch Basics: Tensors and Gradients](https://medium.com/swlh/pytorch-basics-tensors-and-gradients-eb2f6e8a6eee)
