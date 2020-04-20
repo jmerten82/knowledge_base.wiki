@@ -47,6 +47,19 @@ Internal Covariate Shift](http://proceedings.mlr.press/v37/ioffe15.pdf)
 ### NLP
 * [Vaswani et al. (2017): Attention is all you need](http://papers.nips.cc/paper/7181-attention-is-all-you-need)
 ### GAN
+* [Goodfellow wt al. (2014): Generative Adversarial Networks](https://arxiv.org/abs/1406.2661)
+* [Radford et al. (2015: )Unsupervised Representation Learning with Deep Convolutional Generative Adversarial Networks
+](https://arxiv.org/abs/1511.06434)
+* [Salimans et al. (2016): Improved Techniques for Training GANs](https://arxiv.org/abs/1606.03498)
+* [Mirza et al. (2014): Conditional Generative Adversarial Nets](https://arxiv.org/abs/1411.1784)
+* [Karras et al. (2017): Progressive Growing of GANs for Improved Quality, Stability, and Variation](https://arxiv.org/abs/1710.10196)
+* [Brock et al. (2019): Large Scale GAN Training for High Fidelity Natural Image Synthesis](https://arxiv.org/abs/1809.11096)
+* [Karras et al. (2019): A Style-Based Generator Architecture for Generative Adversarial Networks
+](https://arxiv.org/abs/1812.04948)
+* [Zhu et al. (2017): Unpaired Image-to-Image Translation using Cycle-Consistent Adversarial Networks](https://arxiv.org/abs/1703.10593)
+* [Isola et al. (2016): Image-to-Image Translation with Conditional Adversarial Networks
+](https://arxiv.org/abs/1611.07004)
+* [Zhang et al. (2017): StackGAN: Text to Photo-realistic Image Synthesis with Stacked Generative Adversarial Networks](https://arxiv.org/abs/1612.03242)
 
 ### XAI
 * [Lundberg et al.(2017): A Unified Approach to Interpreting Model Predictions](https://arxiv.org/abs/1705.07874)
