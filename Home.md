@@ -11,6 +11,7 @@ Some description
 * [Tensorflow](https://github.com/tensorflow/tensorflow)
 * [SHAP](https://github.com/slundberg/shap)
 * [MLflow](https://github.com/mlflow/mlflow)
+* [Captum](https://captum.ai/)
 ## Spatial
 * [The Computational Geometry Algorithms Library (CGAL)](https://www.cgal.org/)
 ## Linear Algebra
