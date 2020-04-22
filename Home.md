@@ -63,6 +63,7 @@ Internal Covariate Shift](http://proceedings.mlr.press/v37/ioffe15.pdf)
 * [Isola et al. (2016): Image-to-Image Translation with Conditional Adversarial Networks
 ](https://arxiv.org/abs/1611.07004)
 * [Zhang et al. (2017): StackGAN: Text to Photo-realistic Image Synthesis with Stacked Generative Adversarial Networks](https://arxiv.org/abs/1612.03242)
+* [Arjovsky et al. (2017): Wasserstein GAN](https://arxiv.org/abs/1701.07875)
 
 ### XAI
 * [Lundberg et al.(2017): A Unified Approach to Interpreting Model Predictions](https://arxiv.org/abs/1705.07874)
