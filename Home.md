@@ -98,3 +98,6 @@ In the reverse order that I saw them
 ## Mathematical Physics
 * [He (2017): Deep-Learning the Landscape
 ](https://arxiv.org/abs/1706.02714)
+
+## Graph Theory and GNNs
+* [Wu et al. (2019): A Comprehensive Survey on Graph Neural Networks](https://arxiv.org/abs/1901.00596)
