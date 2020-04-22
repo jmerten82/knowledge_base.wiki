@@ -7,11 +7,10 @@ Some description
 * [Dask](https://github.com/dask/dask)
 ## Machine -and Deep Learning
 * [scikit-learn](https://github.com/scikit-learn/scikit-learn)
-* [PyTorch](https://github.com/pytorch/pytorch)
+* [PyTorch](https://github.com/pytorch/pytorch) + [Captum](https://captum.ai/)
 * [Tensorflow](https://github.com/tensorflow/tensorflow)
 * [SHAP](https://github.com/slundberg/shap)
 * [MLflow](https://github.com/mlflow/mlflow)
-* [Captum](https://captum.ai/)
 ## Spatial
 * [The Computational Geometry Algorithms Library (CGAL)](https://www.cgal.org/)
 ## Linear Algebra
