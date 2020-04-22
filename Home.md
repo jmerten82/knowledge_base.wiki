@@ -64,6 +64,8 @@ Internal Covariate Shift](http://proceedings.mlr.press/v37/ioffe15.pdf)
 ](https://arxiv.org/abs/1611.07004)
 * [Zhang et al. (2017): StackGAN: Text to Photo-realistic Image Synthesis with Stacked Generative Adversarial Networks](https://arxiv.org/abs/1612.03242)
 * [Arjovsky et al. (2017): Wasserstein GAN](https://arxiv.org/abs/1701.07875)
+* [Heusel at al. (2017): GANs Trained by a Two Time-Scale Update Rule Converge to a Local Nash Equilibrium](https://arxiv.org/abs/1706.08500)
+* [Gulrajani et al. (2017): Improved Training of Wasserstein GANs](https://arxiv.org/abs/1704.00028)
 
 ### XAI
 * [Lundberg et al.(2017): A Unified Approach to Interpreting Model Predictions](https://arxiv.org/abs/1705.07874)
