@@ -5,6 +5,7 @@ Some description
 * [Pandas](https://github.com/pandas-dev/pandas)
 * [Spark](https://github.com/apache/spark)
 * [Dask](https://github.com/dask/dask)
+* [Joblib](https://github.com/joblib/joblib)
 ## Machine -and Deep Learning
 * [scikit-learn](https://github.com/scikit-learn/scikit-learn)
 * [PyTorch](https://github.com/pytorch/pytorch) + [Captum](https://captum.ai/)
