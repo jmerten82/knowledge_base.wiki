@@ -21,6 +21,7 @@ Some description
 ## Optimisation
 * [Microsoft DeepSpeed](https://github.com/microsoft/DeepSpeed)
 * [Optimization with PuLP](https://github.com/coin-or/pulp)
+* [BayesianOptimization](https://github.com/fmfn/BayesianOptimization)
 ## Various
 * [Daniel Schneider's github](https://github.com/danielsc)
 
