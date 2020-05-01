@@ -6,6 +6,7 @@ Some description
 * [Spark](https://github.com/apache/spark)
 * [Dask](https://github.com/dask/dask)
 * [Joblib](https://github.com/joblib/joblib)
+* [Docker](https://docs.docker.com/) 
 ## Machine -and Deep Learning
 * [scikit-learn](https://github.com/scikit-learn/scikit-learn)
 * [PyTorch](https://github.com/pytorch/pytorch) + [Captum](https://captum.ai/)
