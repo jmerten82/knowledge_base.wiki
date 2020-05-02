@@ -56,6 +56,7 @@ Internal Covariate Shift](http://proceedings.mlr.press/v37/ioffe15.pdf)
 * [Girshick (2015): Fast R-CNN](https://arxiv.org/abs/1504.08083)
 * [Ren et al. (2015): Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks](https://arxiv.org/abs/1506.01497)
 * [Redmon et al. (2015): You Only Look Once: Unified, Real-Time Object Detection]()https://arxiv.org/abs/1506.02640
+* [Redmon et al. (2018): YOLOv3: An Incremental Improvement](https://arxiv.org/abs/1804.02767)
 ### NLP
 * [Vaswani et al. (2017): Attention is all you need](http://papers.nips.cc/paper/7181-attention-is-all-you-need)
 ### GAN
