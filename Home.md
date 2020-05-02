@@ -100,6 +100,7 @@ In the reverse order that I saw them
 # Algorithms
 ## Differential equations
 ## Optimisation
+* [Ruder (2016): An overview of gradient descent optimization algorithms](https://arxiv.org/abs/1609.04747)
 
 # Hardware
 
