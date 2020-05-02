@@ -91,6 +91,7 @@ Internal Covariate Shift](http://proceedings.mlr.press/v37/ioffe15.pdf)
 * [Mnih et al. (2015): Human-level control through deep reinforcement learning](https://www.nature.com/articles/nature14236) 
 ### XAI
 * [Lundberg et al.(2017): A Unified Approach to Interpreting Model Predictions](https://arxiv.org/abs/1705.07874)
+* [Ribeiro et al. (2016): "Why Should I Trust You?": Explaining the Predictions of Any Classifier](https://arxiv.org/abs/1602.04938)
 
 ### Optimisation
 * [Draxler et al. (2018): Essentially No Barriers in Neural Network Energy Landscape](http://proceedings.mlr.press/v80/draxler18a/draxler18a.pdf)
