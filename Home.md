@@ -119,6 +119,7 @@ In the reverse order that I saw them
 * [The Jupyter Notebook
 ](https://jupyter-notebook.readthedocs.io/en/stable/index.html)
 * [Learn Enough Docker to be Useful](https://towardsdatascience.com/learn-enough-docker-to-be-useful-b7ba70caeb4b)
+* [Collection of XAI material](https://github.com/anguyen8/XAI-papers)
 
 # Algorithms
 ## Differential equations
