@@ -109,6 +109,7 @@ In the reverse order that I saw them
 * [PyTorch Basics: Tensors and Gradients](https://medium.com/swlh/pytorch-basics-tensors-and-gradients-eb2f6e8a6eee)
 * [The Jupyter Notebook
 ](https://jupyter-notebook.readthedocs.io/en/stable/index.html)
+* [Learn Enough Docker to be Useful](https://towardsdatascience.com/learn-enough-docker-to-be-useful-b7ba70caeb4b)
 
 # Algorithms
 ## Differential equations
