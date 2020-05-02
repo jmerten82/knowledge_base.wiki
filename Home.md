@@ -59,6 +59,13 @@ Internal Covariate Shift](http://proceedings.mlr.press/v37/ioffe15.pdf)
 * [Redmon et al. (2018): YOLOv3: An Incremental Improvement](https://arxiv.org/abs/1804.02767)
 ### NLP
 * [Vaswani et al. (2017): Attention is all you need](http://papers.nips.cc/paper/7181-attention-is-all-you-need)
+* [Dai et al. (2019): Transformer-XL: Attentive Language Models Beyond a Fixed-Length Context](https://arxiv.org/abs/1901.02860)
+* [Devlin et al. (2018): BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding
+](https://arxiv.org/abs/1810.04805)
+* [Vinyals et al. (2015): A Neural Conversational Model](https://arxiv.org/abs/1506.05869)
+* [Gao et al. (2018): Neural Approaches to Conversational AI](https://arxiv.org/abs/1809.08267)
+* [Lan et al. (2019): ALBERT: A Lite BERT for Self-supervised Learning of Language Representations](https://arxiv.org/abs/1909.11942)
+* [Yang et al. (2019): XLNet: Generalized Autoregressive Pretraining for Language Understanding](https://arxiv.org/abs/1909.11942)
 ### GAN
 * [Goodfellow wt al. (2014): Generative Adversarial Networks](https://arxiv.org/abs/1406.2661)
 * [Radford et al. (2015: )Unsupervised Representation Learning with Deep Convolutional Generative Adversarial Networks
