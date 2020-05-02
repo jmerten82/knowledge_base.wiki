@@ -90,6 +90,7 @@ Internal Covariate Shift](http://proceedings.mlr.press/v37/ioffe15.pdf)
 ### RL
 * [Mnih et al. (2015): Human-level control through deep reinforcement learning](https://www.nature.com/articles/nature14236) 
 ### XAI
+* [Christoph Molnar: Interpretable Machine Learning - A Guide for Making Black Box Models Explainable.](https://christophm.github.io/interpretable-ml-book/)
 * [Lundberg et al.(2017): A Unified Approach to Interpreting Model Predictions](https://arxiv.org/abs/1705.07874)
 * [Ribeiro et al. (2016): "Why Should I Trust You?": Explaining the Predictions of Any Classifier](https://arxiv.org/abs/1602.04938)
 
