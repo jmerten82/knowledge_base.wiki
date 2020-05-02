@@ -78,8 +78,9 @@ Internal Covariate Shift](http://proceedings.mlr.press/v37/ioffe15.pdf)
 
 ### Optimisation
 * [Draxler et al. (2018): Essentially No Barriers in Neural Network Energy Landscape](http://proceedings.mlr.press/v80/draxler18a/draxler18a.pdf)
-
-## Articles 
+* [Dauphin et al. (2014): Identifying and attacking the saddle point problem in high-dimensional non-convex optimization](https://arxiv.org/abs/1406.2572) 
+* [Chaudhari et al. (2017): Stochastic gradient descent performs variational inference, converges to limit cycles for deep networks](https://arxiv.org/abs/1710.11029)
+## Articles
 In the reverse order that I saw them
 * [The mathematics of optimization for deep learning](https://towardsdatascience.com/the-mathematics-of-optimization-for-deep-learning-11af2b1fda30)
 * [Must-Read Papers on GANs](https://towardsdatascience.com/must-read-papers-on-gans-b665bbae3317)
