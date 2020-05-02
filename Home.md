@@ -48,7 +48,7 @@ Internal Covariate Shift](http://proceedings.mlr.press/v37/ioffe15.pdf)
 * [Karpathy et al. (2014): Large-scale Video Classification with Convolutional Neural Networks](https://www.cv-foundation.org/openaccess/content_cvpr_2014/papers/Karpathy_Large-scale_Video_Classification_2014_CVPR_paper.pdf)
 * [Lowe (2004): Distinctive Image Features from Scale-Invariant Keypoints](https://link.springer.com/article/10.1023/B:VISI.0000029664.99615.94?LI=true)
 * [Kingma and Ba (2014): Adam: A Method for Stochastic Optimization](https://arxiv.org/abs/1412.6980)
-* [Liu et al. (2019): On the Variance of the Adaptive Learning Rate and Beyond](https://arxiv.org/abs/1908.03265v1)
+* [Liu et al. (2019): On the Variance of the Adaptive Learning Rate and Beyond](https://arxiv.org/abs/1908.03265v1) 
 
 ### NLP
 * [Vaswani et al. (2017): Attention is all you need](http://papers.nips.cc/paper/7181-attention-is-all-you-need)
@@ -75,6 +75,9 @@ Internal Covariate Shift](http://proceedings.mlr.press/v37/ioffe15.pdf)
 
 ### XAI
 * [Lundberg et al.(2017): A Unified Approach to Interpreting Model Predictions](https://arxiv.org/abs/1705.07874)
+
+### Optimisation
+* [Draxler et al. (2018): Essentially No Barriers in Neural Network Energy Landscape](http://proceedings.mlr.press/v80/draxler18a/draxler18a.pdf)
 
 ## Articles 
 In the reverse order that I saw them
