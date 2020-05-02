@@ -80,6 +80,8 @@ Internal Covariate Shift](http://proceedings.mlr.press/v37/ioffe15.pdf)
 * [Zhang et al. (2018): Self-Attention Generative Adversarial Networks
 ](https://arxiv.org/abs/1805.08318) 
 
+### RL
+* [Mnih et al. (2015): Human-level control through deep reinforcement learning](https://www.nature.com/articles/nature14236) 
 ### XAI
 * [Lundberg et al.(2017): A Unified Approach to Interpreting Model Predictions](https://arxiv.org/abs/1705.07874)
 
