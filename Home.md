@@ -43,6 +43,7 @@ Internal Covariate Shift](http://proceedings.mlr.press/v37/ioffe15.pdf)
 * [Mueller et al. (2019): When Does Label Smoothing Help?](https://arxiv.org/abs/1906.02629v2)
 ### CV
 * [Krizhevsky et al. (2012): “Imagenet classification with deep convolutional neural networks.”](http://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networ)
+* [He at al. (2015): Deep Residual Learning for Image Recognition](https://arxiv.org/abs/1512.03385) 
 * [He et al.(2019): Bag of Tricks for Image Classification (2019)](https://arxiv.org/abs/1812.01187)
 * [Isola et al. (2017): Image-to-image translation with conditional adversarial networks](https://phillipi.github.io/pix2pix/)
 * [Zhu et al. (2017): Unpaired image-to-image translation using cycle-consistent adversarial networks](http://openaccess.thecvf.com/content_iccv_2017/html/Zhu_Unpaired_Image-To-Image_Translation_ICCV_2017_paper.html)
@@ -51,7 +52,10 @@ Internal Covariate Shift](http://proceedings.mlr.press/v37/ioffe15.pdf)
 * [Lowe (2004): Distinctive Image Features from Scale-Invariant Keypoints](https://link.springer.com/article/10.1023/B:VISI.0000029664.99615.94?LI=true)
 * [Kingma and Ba (2014): Adam: A Method for Stochastic Optimization](https://arxiv.org/abs/1412.6980)
 * [Liu et al. (2019): On the Variance of the Adaptive Learning Rate and Beyond](https://arxiv.org/abs/1908.03265v1) 
-
+* [Girshick et al. (2013): Rich feature hierarchies for accurate object detection and semantic segmentation](https://arxiv.org/abs/1311.2524)
+* [Girshick (2015): Fast R-CNN](https://arxiv.org/abs/1504.08083)
+* [Ren et al. (2015): Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks](https://arxiv.org/abs/1506.01497)
+* [Redmon et al. (2015): You Only Look Once: Unified, Real-Time Object Detection]()https://arxiv.org/abs/1506.02640
 ### NLP
 * [Vaswani et al. (2017): Attention is all you need](http://papers.nips.cc/paper/7181-attention-is-all-you-need)
 ### GAN
