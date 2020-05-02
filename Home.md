@@ -31,6 +31,7 @@ Some description
 ### General
 * [Rumelhart et al. (1986): Learning representations by back-propagating errors](https://www.nature.com/articles/323533a0)
 * [Hinton et al. (2006): A fast learning algorithm for deep belief net](https://www.cs.toronto.edu/~hinton/absps/fastnc.pdf)
+* [Hinton et al. (2015): Distilling the Knowledge in a Neural Network](https://arxiv.org/abs/1503.02531) 
 * [Nakkiran et al. (2019): Deep Double Descent: Where Bigger Models and More Data Hurt](https://arxiv.org/abs/1912.02292)
 * [Hu et al. (2019): Efficient Forward Architecture Search](https://arxiv.org/abs/1905.13360)
 * [Ioffe et al. (2015): Batch Normalization: Accelerating Deep Network Training by Reducing
