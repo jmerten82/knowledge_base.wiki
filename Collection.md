@@ -16,6 +16,7 @@ Some description
 * [MLflow](https://github.com/mlflow/mlflow)
 ## Spatial
 * [The Computational Geometry Algorithms Library (CGAL)](https://www.cgal.org/)
+* [Faiss](https://github.com/facebookresearch/faiss)
 ## Linear Algebra
 * [cuBLAS](https://developer.nvidia.com/cublas)
 * [MAGMA](http://icl.cs.utk.edu/magma/)
