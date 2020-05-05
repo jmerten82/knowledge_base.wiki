@@ -11,7 +11,7 @@ Some description
 ## Machine -and Deep Learning
 * [scikit-learn](https://github.com/scikit-learn/scikit-learn)
 * [PyTorch](https://github.com/pytorch/pytorch) + [Captum](https://captum.ai/)
-* [Tensorflow](https://github.com/tensorflow/tensorflow)
+* [Tensorflow](https://github.com/tensorflow/tensorflow) + [Lucid](https://github.com/tensorflow/lucid/)
 * [SHAP](https://github.com/slundberg/shap)
 * [MLflow](https://github.com/mlflow/mlflow)
 ## Spatial
@@ -123,6 +123,8 @@ In the reverse order that I saw them
 ](https://jupyter-notebook.readthedocs.io/en/stable/index.html)
 * [Learn Enough Docker to be Useful](https://towardsdatascience.com/learn-enough-docker-to-be-useful-b7ba70caeb4b)
 * [Collection of XAI material](https://github.com/anguyen8/XAI-papers)
+## Websites
+* [Microscope](https://microscope.openai.com/)
 
 # Algorithms
 ## Differential equations
