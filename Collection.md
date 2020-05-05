@@ -95,6 +95,7 @@ Internal Covariate Shift](http://proceedings.mlr.press/v37/ioffe15.pdf)
 * [Christoph Molnar: Interpretable Machine Learning - A Guide for Making Black Box Models Explainable.](https://christophm.github.io/interpretable-ml-book/)
 * [Lundberg et al.(2017): A Unified Approach to Interpreting Model Predictions](https://arxiv.org/abs/1705.07874)
 * [Ribeiro et al. (2016): "Why Should I Trust You?": Explaining the Predictions of Any Classifier](https://arxiv.org/abs/1602.04938)
+* [Olah et al. (2018): The Building Blocks of Interpretability](https://distill.pub/2018/building-blocks/)
 
 ### Optimisation
 * [Draxler et al. (2018): Essentially No Barriers in Neural Network Energy Landscape](http://proceedings.mlr.press/v80/draxler18a/draxler18a.pdf)
