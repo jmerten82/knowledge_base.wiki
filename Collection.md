@@ -140,5 +140,9 @@ In the reverse order that I saw them
 * [He (2017): Deep-Learning the Landscape
 ](https://arxiv.org/abs/1706.02714)
 
+## Group Theory and Topology
+* [Mixing Topology and Deep Learning with PersLay](https://towardsdatascience.com/mixing-topology-and-deep-learning-with-perslay-2e60af69c321)
+* [A concrete application of Topological Data Analysis](https://towardsdatascience.com/a-concrete-application-of-topological-data-analysis-86b89aa27586)
+
 ## Graph Theory and GNNs
 * [Wu et al. (2019): A Comprehensive Survey on Graph Neural Networks](https://arxiv.org/abs/1901.00596)
