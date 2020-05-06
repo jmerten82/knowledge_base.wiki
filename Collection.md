@@ -43,6 +43,7 @@ Internal Covariate Shift](http://proceedings.mlr.press/v37/ioffe15.pdf)
 * [Miyato et al. (2018): Spectral Normalization for Generative Adversarial Networks](https://arxiv.org/abs/1802.05957)
 * [Chollet (2019): On the Measure of Intelligence](https://arxiv.org/abs/1911.01547)
 * [Mueller et al. (2019): When Does Label Smoothing Help?](https://arxiv.org/abs/1906.02629v2)
+* [Wu et al. (2018): Group Normalization](https://arxiv.org/abs/1803.08494)
 ### CV
 * [Krizhevsky et al. (2012): “Imagenet classification with deep convolutional neural networks.”](http://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networ)
 * [He at al. (2015): Deep Residual Learning for Image Recognition](https://arxiv.org/abs/1512.03385) 
