@@ -143,6 +143,7 @@ In the reverse order that I saw them
 ## Mathematical Physics
 * [He (2017): Deep-Learning the Landscape
 ](https://arxiv.org/abs/1706.02714)
+* [Roberts et al. (2019): TensorNetwork: A Library for Physics and Machine Learning](https://arxiv.org/abs/1905.01330)
 
 ## Group Theory and Topology
 * [Mixing Topology and Deep Learning with PersLay](https://towardsdatascience.com/mixing-topology-and-deep-learning-with-perslay-2e60af69c321)
