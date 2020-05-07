@@ -10,10 +10,12 @@ Some description
 * [THE HDF5® LIBRARY & FILE FORMAT](https://www.hdfgroup.org/solutions/hdf5/)
 ## Machine -and Deep Learning
 * [scikit-learn](https://github.com/scikit-learn/scikit-learn)
-* [PyTorch](https://github.com/pytorch/pytorch) + [Captum](https://captum.ai/)
+* [PyTorch](https://github.com/pytorch/pytorch) + [Captum](https://captum.ai/) + [Ax](https://github.com/facebook/Ax)
 * [Tensorflow](https://github.com/tensorflow/tensorflow) + [Lucid](https://github.com/tensorflow/lucid/)
 * [SHAP](https://github.com/slundberg/shap)
 * [MLflow](https://github.com/mlflow/mlflow)
+* [Hyperopt](https://github.com/hyperopt/hyperopt)
+* [tune](https://github.com/ray-project/ray/tree/master/python/ray/tune)
 ## Spatial
 * [The Computational Geometry Algorithms Library (CGAL)](https://www.cgal.org/)
 * [Faiss](https://github.com/facebookresearch/faiss)
