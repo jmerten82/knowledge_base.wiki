@@ -139,6 +139,8 @@ In the reverse order that I saw them
 ## Differential equations
 ## Optimisation
 * [Ruder (2016): An overview of gradient descent optimization algorithms](https://arxiv.org/abs/1609.04747)
+## Spatial
+8 [Johnson et al. (2017): Billion-scale similarity search with GPUs](https://arxiv.org/abs/1702.08734)
 
 # Hardware
 
