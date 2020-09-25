@@ -64,6 +64,7 @@ Internal Covariate Shift](http://proceedings.mlr.press/v37/ioffe15.pdf)
 * [Redmon et al. (2015): You Only Look Once: Unified, Real-Time Object Detection]()https://arxiv.org/abs/1506.02640
 * [Redmon et al. (2018): YOLOv3: An Incremental Improvement](https://arxiv.org/abs/1804.02767)
 ### NLP
+* [Brown et al. (2020): Language Models are Few-Shot Learners (GPT-3)](https://arxiv.org/abs/2005.14165)
 * [Vaswani et al. (2017): Attention is all you need](http://papers.nips.cc/paper/7181-attention-is-all-you-need)
 * [Dai et al. (2019): Transformer-XL: Attentive Language Models Beyond a Fixed-Length Context](https://arxiv.org/abs/1901.02860)
 * [Devlin et al. (2018): BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding
