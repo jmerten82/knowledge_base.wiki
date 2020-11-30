@@ -8,6 +8,7 @@ Some description
 * [Joblib](https://github.com/joblib/joblib)
 * [Docker](https://docs.docker.com/)
 * [THE HDF5® LIBRARY & FILE FORMAT](https://www.hdfgroup.org/solutions/hdf5/)
+* [Delta Lake](https://docs.delta.io/latest/index.html)
 ## Machine -and Deep Learning
 * [scikit-learn](https://github.com/scikit-learn/scikit-learn)
 * [PyTorch](https://github.com/pytorch/pytorch) + [Captum](https://captum.ai/) + [Ax](https://github.com/facebook/Ax)
