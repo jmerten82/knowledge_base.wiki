@@ -48,6 +48,7 @@ Internal Covariate Shift](http://proceedings.mlr.press/v37/ioffe15.pdf)
 * [Mueller et al. (2019): When Does Label Smoothing Help?](https://arxiv.org/abs/1906.02629v2)
 * [Wu et al. (2018): Group Normalization](https://arxiv.org/abs/1803.08494)
 * [Frankle  et al. (2018): The Lottery Ticket Hypothesis: Finding Sparse, Trainable Neural Networks](https://arxiv.org/abs/1803.03635)
+* [Yan et al. (2020): Temporal Convolutional Networks for the Advance Prediction of ENSO](https://www.nature.com/articles/s41598-020-65070-5)
 ### CV
 * [Krizhevsky et al. (2012): “Imagenet classification with deep convolutional neural networks.”](http://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networ)
 * [He at al. (2015): Deep Residual Learning for Image Recognition](https://arxiv.org/abs/1512.03385) 
