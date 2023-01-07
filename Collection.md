@@ -134,6 +134,7 @@ In the reverse order that I saw them
 * [Learn Enough Docker to be Useful](https://towardsdatascience.com/learn-enough-docker-to-be-useful-b7ba70caeb4b)
 * [Collection of XAI material](https://github.com/anguyen8/XAI-papers)
 ## Websites
+* [Hugging Face](https://huggingface.co/)
 * [Facebook AI Research](https://ai.facebook.com/)
 * [Google Brain](https://research.google/teams/brain/)
 * [Deepmind](https://deepmind.com)
