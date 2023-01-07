@@ -109,6 +109,9 @@ Internal Covariate Shift](http://proceedings.mlr.press/v37/ioffe15.pdf)
 * [Dauphin et al. (2014): Identifying and attacking the saddle point problem in high-dimensional non-convex optimization](https://arxiv.org/abs/1406.2572) 
 * [Chaudhari et al. (2017): Stochastic gradient descent performs variational inference, converges to limit cycles for deep networks](https://arxiv.org/abs/1710.11029)
 * [Ding et al. (2019): An Adaptive and Momental Bound Method for Stochastic Learning](https://arxiv.org/abs/1910.12249v1)
+### MLOps
+* [Machine Learning Operations (MLOps): Overview, Definition, and Architecture
+](https://arxiv.org/abs/2205.02302)
 ## Articles
 In the reverse order that I saw them
 * [The mathematics of optimization for deep learning](https://towardsdatascience.com/the-mathematics-of-optimization-for-deep-learning-11af2b1fda30)
