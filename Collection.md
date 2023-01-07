@@ -128,6 +128,7 @@ In the reverse order that I saw them
 * [Google AI](https://ai.googleblog.com/)
 * [Medium](https://www.medium.com)
 * [OpenAI](https://openai.com/blog/)
+* [Visio](https://viso.ai/blog/)
 
 ## Tutorials
 * [Extensive course overview](https://madewithml.com/topics/) 
