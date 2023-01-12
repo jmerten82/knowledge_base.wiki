@@ -128,6 +128,7 @@ In the reverse order that I saw them
 * [Microsoft Open Sources ZeRO and DeepSpeed: The Technologies Behind the Biggest Language Model in History](https://towardsdatascience.com/microsoft-open-sources-zero-and-deepspeed-the-technologies-behind-the-biggest-language-model-in-5fc70e331b2d)
 * [Microsoft Introduces Project Petridish to Find the Best Neural Network for your Problem](https://towardsdatascience.com/microsoft-introduces-project-petridish-to-find-the-best-neural-network-for-your-problem-f3022bee5fce)
 * [AI Papers to Read in 2020](https://towardsdatascience.com/ai-papers-to-read-in-2020-ac0e4e91d915)
+* [Stephen Wolfram on ChatGPT](https://writings.stephenwolfram.com/2023/01/wolframalpha-as-the-way-to-bring-computational-knowledge-superpowers-to-chatgpt/)
 
 ## Blogs
 * [Google AI](https://ai.googleblog.com/)
