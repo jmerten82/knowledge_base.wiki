@@ -100,6 +100,7 @@ Internal Covariate Shift](http://proceedings.mlr.press/v37/ioffe15.pdf)
 * [Ramesh et al. (2022): Hierarchical Text-Conditional
 Image Generation with CLIP Latents](https://arxiv.org/abs/2204.06125)
 * [Wang et al. (2023): Neural Codec Language Models are Zero-Shot Text to Speech Synthesizers](https://arxiv.org/abs/2301.02111)
+* [Saharia et al. (2022): Photorealistic Text-to-Image Diffusion Models with Deep Language Understanding](https://arxiv.org/abs/2205.11487)
 
 ### RL
 * [Mnih et al. (2015): Human-level control through deep reinforcement learning](https://www.nature.com/articles/nature14236) 
