@@ -99,6 +99,7 @@ Internal Covariate Shift](http://proceedings.mlr.press/v37/ioffe15.pdf)
 * [Chang et. (2023): Muse: Text-To-Image Generation via Masked Generative Transformers](https://arxiv.org/abs/2301.00704)
 * [Ramesh et al. (2022): Hierarchical Text-Conditional
 Image Generation with CLIP Latents](https://arxiv.org/abs/2204.06125)
+* [Wang et al. (2023): Neural Codec Language Models are Zero-Shot Text to Speech Synthesizers](https://arxiv.org/abs/2301.02111)
 
 ### RL
 * [Mnih et al. (2015): Human-level control through deep reinforcement learning](https://www.nature.com/articles/nature14236) 
