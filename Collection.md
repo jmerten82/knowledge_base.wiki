@@ -96,8 +96,7 @@ Internal Covariate Shift](http://proceedings.mlr.press/v37/ioffe15.pdf)
 * [Kodali et al. (2017): On Convergence and Stability of GANs](https://arxiv.org/abs/1705.07215)
 * [Zhang et al. (2018): Self-Attention Generative Adversarial Networks
 ](https://arxiv.org/abs/1805.08318) 
-*[Chang et. (2023): Muse: Text-To-Image Generation via Masked Generative Transformers
-](https://arxiv.org/abs/2301.00704)
+* [Chang et. (2023): Muse: Text-To-Image Generation via Masked Generative Transformers](https://arxiv.org/abs/2301.00704)
 
 ### RL
 * [Mnih et al. (2015): Human-level control through deep reinforcement learning](https://www.nature.com/articles/nature14236) 
