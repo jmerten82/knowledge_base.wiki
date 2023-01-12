@@ -76,7 +76,7 @@ Internal Covariate Shift](http://proceedings.mlr.press/v37/ioffe15.pdf)
 * [Gao et al. (2018): Neural Approaches to Conversational AI](https://arxiv.org/abs/1809.08267)
 * [Lan et al. (2019): ALBERT: A Lite BERT for Self-supervised Learning of Language Representations](https://arxiv.org/abs/1909.11942)
 * [Yang et al. (2019): XLNet: Generalized Autoregressive Pretraining for Language Understanding](https://arxiv.org/abs/1909.11942)
-### GAN
+### Generative AI and GAN
 * [Goodfellow wt al. (2014): Generative Adversarial Networks](https://arxiv.org/abs/1406.2661)
 * [Radford et al. (2015: )Unsupervised Representation Learning with Deep Convolutional Generative Adversarial Networks
 ](https://arxiv.org/abs/1511.06434)
@@ -96,6 +96,8 @@ Internal Covariate Shift](http://proceedings.mlr.press/v37/ioffe15.pdf)
 * [Kodali et al. (2017): On Convergence and Stability of GANs](https://arxiv.org/abs/1705.07215)
 * [Zhang et al. (2018): Self-Attention Generative Adversarial Networks
 ](https://arxiv.org/abs/1805.08318) 
+*[Chang et. (2023): Muse: Text-To-Image Generation via Masked Generative Transformers
+](https://arxiv.org/abs/2301.00704)
 
 ### RL
 * [Mnih et al. (2015): Human-level control through deep reinforcement learning](https://www.nature.com/articles/nature14236) 
